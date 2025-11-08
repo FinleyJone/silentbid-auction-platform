@@ -1,5 +1,6 @@
 import type { NextConfig } from "next";
 
+// Next.js configuration for static export with FHEVM support
 const nextConfig: NextConfig = {
   output: 'export',
   images: {
