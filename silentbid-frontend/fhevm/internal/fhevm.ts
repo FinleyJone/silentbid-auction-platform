@@ -1,3 +1,4 @@
+// FHEVM integration module for encrypted operations
 import { isAddress, Eip1193Provider, JsonRpcProvider } from "ethers";
 import type {
   FhevmInitSDKOptions,
