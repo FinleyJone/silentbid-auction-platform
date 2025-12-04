@@ -47,6 +47,7 @@ contract SilentBidAuction is ZamaEthereumConfig {
     mapping(uint256 => mapping(address => uint256[])) public bidderBidIndices; // auctionId => bidder => bid indices
 
     // ============ Events ============
+    // Events for auction lifecycle and bid tracking
     event AuctionCreated(
         uint256 indexed auctionId,
         address indexed creator,

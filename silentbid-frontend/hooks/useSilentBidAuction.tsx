@@ -1,5 +1,6 @@
 "use client";
 
+// Custom hook for interacting with SilentBidAuction contract
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { ethers } from "ethers";
 import type { FhevmInstance } from "@/fhevm/fhevmTypes";
