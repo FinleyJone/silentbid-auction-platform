@@ -1,5 +1,6 @@
 "use client";
 
+// MetaMask provider hook with EIP-6963 support and auto-reconnection
 import {
   createContext,
   ReactNode,
