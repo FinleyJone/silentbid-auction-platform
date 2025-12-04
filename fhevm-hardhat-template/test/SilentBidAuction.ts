@@ -19,6 +19,7 @@ async function deployFixture() {
   return { contract, contractAddress };
 }
 
+// Test suite for SilentBidAuction contract with FHEVM encryption
 describe("SilentBidAuction", function () {
   let signers: Signers;
   let contract: SilentBidAuction;
